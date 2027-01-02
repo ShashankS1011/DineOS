@@ -45,9 +45,9 @@ supplies an organisation id. The server resolves it from the active branch.
 ## Rollout
 
 The schema change lives in `docs/pending-migrations/organisation_branches.sql`
-until its migration version is confirmed in issue #85. Issue #85 lists 00054
-as next available, but that version must be confirmed for this feature before
-the file moves into `supabase/migrations/`. Apply the migration before
+and uses the assigned migration version 00054. It stays in the pending
+folder for now. When it is integrated as
+`supabase/migrations/00054_organisation_branches.sql`, apply the migration before
 deploying the matching application code, because branch screens read
 `restaurants.organisation_id` and the `organisations` table.
 
