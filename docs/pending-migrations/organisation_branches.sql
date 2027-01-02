@@ -1,9 +1,8 @@
--- PENDING MIGRATION: organisation_branches.sql (#191)
--- DO NOT assign a numeric prefix inside supabase/migrations/ until the version
--- is confirmed in issue #85. Issue #85 lists 00054 as next available, but that
--- still needs maintainer confirmation for this feature before integration.
--- Once confirmed, move this file to
--- supabase/migrations/<confirmed_version>_organisation_branches.sql and apply
+-- PENDING MIGRATION: 00054_organisation_branches.sql (#191)
+-- The assigned migration version is 00054. Keep this file in
+-- docs/pending-migrations/organisation_branches.sql for now. When it is
+-- integrated, move this file to
+-- supabase/migrations/00054_organisation_branches.sql and apply
 -- it before deploying the matching application code.
 --
 -- Model: a branch is a restaurant row. Every existing tenant scoped table
